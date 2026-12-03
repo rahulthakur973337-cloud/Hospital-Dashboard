@@ -1,0 +1,7 @@
+node_modules
+dist
+
+# Local env files (commit the .env.example files instead)
+.env
+.env.local
+!.env.example
